@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:900|Raleway:500,700");
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #850825;
+  color: #ffe8e3;
+  margin: 0;
+  text-align: left;
+  background-image: url("../img/gift.png");
+  background-size: 200px;
+  background-position: right top;
+  background-repeat: repeat-y;
+  padding-left: 20px; /* global left spacing */
+}
+
+/* HEADERS */
+h1 {
+  font-family: "Playfair Display", serif;
+  padding: 20px 0 10px 0;
+  margin: 0;
+  color: #ffdf9e;
+  font-size: 2.2em;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 15px 0;
+  margin-top: 10px;
+  color: #ffd4c8;
+  border-bottom: 1px solid #ffbbaa;
+  width: 60%;
+  margin-left: 0;
+  text-align: left;
+}
+
+/* PARAGRAPHS */
+p {
+  padding: 8px 0;
+  width: 60%;
+  font-size: 1em;
+  color: #ffe6e1;
+  margin: 0 0 10px 0;
+}
+
+/* LIST (Top Gift Picks) */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+ul li {
+  padding: 6px 0;
+  color: #ffe6e6;
+  font-weight: 600;
+}
+
+/* TABLE */
+table {
+  width: 65%;
+  margin-top: 20px;
+  margin-left: 0;
+  border-collapse: collapse;
+  background-color: #7a0622;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ffbdb1;
+}
+
+th {
+  text-transform: uppercase;
+  font-size: 0.75em;
+  letter-spacing: 0.2em;
+  padding: 10px;
+  background-color: #ffbdb1;
+  color: #530517;
+}
+
+td {
+  padding: 12px;
+  color: #ffe8e3;
+  border-bottom: 1px solid #8f1633;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* LINKS */
+a {
+  color: #ffe6e1;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  color: white;
+}
+
+/* NAV */
+nav {
+  padding: 0.7em;
+  background-color: #730720;
+  width: calc(100% - 20px);
+}
+
+nav a {
+  text-transform: uppercase;
+  padding: .5em;
+}
+
+/* BUTTONS */
+.button {
+  background-color: #ffcabd;
+  color: #850825;
+  border-radius: 300px;
+  transition: .3s;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #ffce82;
+  color: #850825;
+  transition: .1s;
+}
+
+/* OFFER TEXT */
+.offer {
+  text-transform: uppercase;
+}
+
+/* FOOTER */
+footer {
+  background-color: #730720;
+  padding: 10px;
+  width: calc(100% - 20px);
+  color: #ffdad3;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
